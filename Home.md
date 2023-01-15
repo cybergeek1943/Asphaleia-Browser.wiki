@@ -1,0 +1,25 @@
+### v5.xx roadmap
+
+### Upcoming changes
+* Migrate to Engine 4.0
+* Reengineer the Global scope of the code... reorganize the global functions and vars into their respective files
+* Make it so that added websites can be rearranged
+* See if I can replace middle search engine
+* Rewrite the user-agreements and welcome page
+* Move all the account function from Global.gd to a new Account.gd for working exclusively with accounts
+* Use slidebar nodes for each individual settings page
+* Make a class full of functions for ItemLists... for adding and working with items in an ItemList
+
+### Possible Future Features
+* Add support for non-windows OS
+* Add full kiosk support
+* Add the ability to add software programs to the kiosk system such Microsoft word
+* Use firebase for a cloud-based account system... start migrating the counts
+* Add student profiles accounts
+* Use an authenticator app for firebase account login authentication
+* Add support so that the teacher can control all computers and student profiles under the administrators account
+* Add support for day passes to restricted apps that the admin can allow for specific student profiles
+* Add support for a student database where the teacher 
+* Make a separate admin program for the admin's computer
+* ChatGPT Tutor Bot - Also cheating and plagiarism checker - and an AI that tells the admin of students progress
+* Make a separate sub-program for student testing
