@@ -19,5 +19,5 @@
 * Add support for day passes to restricted apps that the admin can allow for specific student profiles
 * Add support for a student database where the teacher 
 * Make a separate admin program for the admin's computer
-* ChatGPT Tutor Bot - Also cheating and plagiarism checker - and an AI that tells the admin of students progress
+* Possibly (at least it would be cool) ChatGPT Tutor Bot - Also cheating and plagiarism checker - and an AI that tells the admin of students progress
 * Make a separate sub-program for student testing
