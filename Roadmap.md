@@ -2,7 +2,7 @@
 * Migrate to Engine 4.0
 * Reengineer the Global scope of the code... reorganize the global functions and vars into their respective files
 * Make it so that added websites can be rearranged
-* See if I can replace middle search engine
+* See if I can replace kiddle search engine
 * Rewrite the user-agreements and welcome page
 * Move all the account function from Global.gd to a new Account.gd for working exclusively with accounts
 * Use slidebar nodes for each individual settings page
