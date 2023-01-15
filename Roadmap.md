@@ -1,5 +1,3 @@
-### v5.xx roadmap
-
 ### Upcoming changes
 * Migrate to Engine 4.0
 * Reengineer the Global scope of the code... reorganize the global functions and vars into their respective files
