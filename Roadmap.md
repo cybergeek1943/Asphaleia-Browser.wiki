@@ -12,7 +12,7 @@
 * Add support for non-windows OS
 * Add full kiosk support
 * Add the ability to add software programs to the kiosk system such as Microsoft word
-* Use firebase for a cloud-based account system... start migrating the counts
+* Use firebase for a cloud-based account system... start migrating the accounts
 * Add student profiles accounts
 * Use an authenticator app for firebase account login authentication
 * Add support so that the teacher can control all computers and student profiles under the administrators account
