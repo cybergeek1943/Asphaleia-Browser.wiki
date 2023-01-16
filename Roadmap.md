@@ -7,6 +7,7 @@
 * Move all the account function from Global.gd to a new Account.gd for working exclusively with accounts
 * Use slidebar nodes for each individual settings page
 * Make a class full of functions for ItemLists... for adding and working with items in an ItemList
+* Combine all the separate theme files into one and then specify as the default in project settings
 
 ### Possible Future Features
 * Add support for non-windows OS
