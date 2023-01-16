@@ -1,5 +1,6 @@
 ### Upcoming changes
 * Migrate to Engine 4.0
+* Integrate internet checker and check for connection before sending emails
 * Reengineer the Global scope of the code... reorganize the global functions and vars into their respective files
 * Make it so that added websites can be rearranged
 * See if I can replace kiddle search engine
