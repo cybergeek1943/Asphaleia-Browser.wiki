@@ -18,7 +18,7 @@
 * Use an authenticator app for firebase account login authentication
 * Add support so that the teacher can control all computers and student profiles under the administrators account
 * Add support for day passes to restricted apps that the admin can allow for specific student profiles
-* Add support for a student database where the teacher 
+* Add support for a student database where the teacher can keep tabs on all the students educational developments as well as all other information about students
 * Make a separate admin program for the admin's computer
 * Possibly (at least it would be cool) ChatGPT Tutor Bot - Also cheating and plagiarism checker - and an AI that tells the admin of students progress
 * Make a separate sub-program for student testing
