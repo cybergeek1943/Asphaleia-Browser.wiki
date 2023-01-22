@@ -10,7 +10,8 @@
 * Make a class full of functions for ItemLists... for adding and working with items in an ItemList
 * When adding a website: make it so that the name field automatically removes anything like “.com” or “.org” and only keeps the name.
 * Combine all the separate theme files into one file and then specify it as the default in project settings
-* When the app window is moved it works just fine… but when scenes are switched the window gets snapped back to the center of the screen.
+* When the app window is moved it works just fine… but when scenes are switched the window gets snapped back to the center of the screen
+* Change the setup account page title from “Create Local Account” to “Create Admin Account”
 
 ### Possible Future Features
 * Add support for non-windows OS
