@@ -1,5 +1,6 @@
 ### Upcoming changes
 * Migrate to Engine 4.0
+* Make drag-and-drop files work for loading user settings on the welcome page and in settings
 * Integrate internet checker and check for connection before sending emails
 * Reengineer the Global scope of the code... reorganize the global functions and vars into their respective files
 * Make it so that added websites can be rearranged
